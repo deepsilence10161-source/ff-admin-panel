@@ -124,7 +124,7 @@
       +   '<div style="background:rgba(185,100,255,.07);border:1px solid rgba(185,100,255,.2);border-radius:10px;padding:10px 12px;margin-bottom:12px">'
       +     '<div style="font-size:11px;color:#ccc;line-height:1.6">User app me profile <b>banner photo</b> badalne se profile UI bigadti thi, isliye ye <b>default BAND</b> hai. '
       +       'Kabhi man ho to yahan se <b>ON</b> kar do — save karte hi user app me <b>turant</b> live ho jata hai (app update/reinstall ki zaroorat nahi). '
-      +       'Purane lage hue banners hamesha dikhte rehte hain; sirf <i>naya</i> change block hota hai.</div>'
+      +       'OFF hone par purane lage hue banners bhi profile card par nahi dikhte — user panel poori tarah clean rehta hai (na upload row, na input, na banner). ON karte hi feature normal wapas.</div>'
       +   '</div>'
       +   '<div class="form-group" style="margin-bottom:10px">'
       +     '<label style="font-size:12px">Banner change allow karein?</label>'
